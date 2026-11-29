@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-	<string name="url_github" translatable="false">https://github.com/hema995/Mangapeak</string>
+	<string name="url_github" translatable="false">https://github.com/mangapeak/MangaPeak</string>
 	<string name="url_telegram_web" translatable="false">https://telegram.me/mangapeak</string>
 	<string name="url_telegram" translatable="false">tg://resolve?domain=mangapeak</string>
 	<string name="url_discord" translatable="false">https://discord.gg/aeVfVuVUr2</string>

@@ -98,6 +98,11 @@ class AboutSettingsFragment : BasePreferenceFragment(R.string.about) {
 				true
 			}
 
+			AppSettings.KEY_LINK_GITHUB -> {
+				openLink(R.string.url_github, preference.title)
+				true
+			}
+
 			else -> super.onPreferenceTreeClick(preference)
 		}
 	}

@@ -36,10 +36,9 @@
 		android:title="@string/discord" />
 
 	<Preference
-		android:key="about_source_code"
+		android:key="about_github"
 		android:persistent="false"
-		android:selectable="false"
-		android:summary="@string/coming_soon"
+		android:summary="@string/url_github"
 		android:title="@string/source_code" />
 
 </PreferenceScreen>
